@@ -1,0 +1,9 @@
+fastapi[standard]
+openai
+httpx
+pydantic-settings
+psycopg[binary]
+python-dotenv
+uvicorn
+sqlalchemy>=2.0
+alembic>=1.13
